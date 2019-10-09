@@ -1,4 +1,3 @@
-# Get API Keys
 
 In order to get started fetching data from Popnable, you have to generate API Key(s). You could generate unlimited API keys in one account.  
 
