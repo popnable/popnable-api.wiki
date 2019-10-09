@@ -1,5 +1,6 @@
 In the following table, we describe how many units consume every call to a particular method. 
-Last Change: 09/10/2019
+
+/Last Change: 09/10/2019/
 
 |Method|Required Consumption|Additional Consumption|MAX Consumption|
 |searchByKeyword()| 10 units | - | 10 units |
