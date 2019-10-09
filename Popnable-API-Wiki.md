@@ -1,4 +1,4 @@
-# **Welcome to Popnable API Wiki.**
+## **Welcome to Popnable API Wiki.**
 In this wiki, we will talk about installing, checking out samples, setting up different configurations, and explanation of the API methods provided by Popnable.
 
 Our Popnable PHP Library Page includes all the documentation related to Popnable API.  
