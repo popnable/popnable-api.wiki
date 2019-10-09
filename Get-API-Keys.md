@@ -22,6 +22,9 @@ _In case, you don't want to use free units, you need to send an email to Popnabl
 You'll be asked for payment via PayPal. 
 * 1000 units cost 10 dollars.
 
+## Regenerate a key
+Regenerate any key with clicking one button - "Regenerate" anytime.
+
 ## Units
 Every request consumes a number of units that could be acquired in two ways:
 * free units - gained through contributing content on Popnable, such as writing an article, add a video, create a playlist, adding artist's biography, and many more. Visit this link to see more about: https://popnable.com/user/units
