@@ -1,0 +1,16 @@
+In the following table, we describe how many units consume every call to a particular method. 
+Last Change: 09/10/2019
+
+|Method|Required Consumption|Additional Consumption|MAX Consumption|
+|searchByKeyword()| 10 units | - | 10 units |
+|getTrends()| 10 units | - | 10 units |
+|getSongs()| 1 unit | every chart +2 units / stats +1 unit | 10 units |
+|getSongsByTrend()| 1 unit | every chart +2 units / stats +1 unit | 10 units |
+|getArtists()| 2 units  | artist chart +2 units / stats +1 unit / fetching songs +2 units | 7 units |
+|getArtistByTrend()| 2 units  | artist chart +2 units / stats +1 unit / fetching songs +2 units | 7 units |
+|getDailyChart()| 10 units | - | 10 units|
+|getWeeklyChart()| 10 units | - | 10 units|
+|getMonthlyChart()|  10 units | - | 10 units|
+|getYearEndChart()|  10 units | - | 10 units|
+|getArtistChart()|  10 units | - | 10 units|
+|getVideos()| 2 units |every chart +2 units / daily stats +2 unit | 12 units |
