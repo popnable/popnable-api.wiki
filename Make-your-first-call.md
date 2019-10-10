@@ -19,6 +19,8 @@ In the following call, we show you an example of how to use Popnable API Library
            'ids' => '2,6,12'
     ])
 
+
+
 If you need to get particular partition of the response, you can write the following:
 
 * $response->getStatus(); - parse text representation of the occurred errors (if any) 
