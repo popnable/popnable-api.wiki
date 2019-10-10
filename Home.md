@@ -10,7 +10,7 @@ Our Popnable PHP Library Page includes all the documentation related to Popnable
 
 ## Library
 * [Installation of Popnable API Library](installation)
-* [Basic Examples](examples)
+* [Basic Examples](Make-your-first-call)
 
 ## API
 * [Methods - 'Consumption of Units' Table](methods-api)
