@@ -1,11 +1,11 @@
 This page describes methods concerning Charts API. Charts API gives you an opportunity to fetch data about thousands of music charts all over the world existing in Popnable repository.
 
 ## Quick Overview
-* getDailyChart() - fetching data about particular daily charts found on Popnable by trend and day.
-* getWeeklyChart() - fetching data about particular weekly charts found on Popnable by trend and day.
-* getMonthlyChart() - fetching data about particular monthly charts found on Popnable by trend and day.
-* getYearEndChart() - fetching data about particular annually charts found on Popnable by trend and day.
-* getArtistChart() - fetching data about particular artist (monthly) charts found on Popnable by trend and day.
+* **getDailyChart()** - fetching data about particular daily charts found on Popnable by trend and day.
+* **getWeeklyChart()** - fetching data about particular weekly charts found on Popnable by trend and day.
+* **getMonthlyChart()** - fetching data about particular monthly charts found on Popnable by trend and day.
+* **getYearEndChart()** - fetching data about particular annually charts found on Popnable by trend and day.
+* **getArtistChart()** - fetching data about particular artist (monthly) charts found on Popnable by trend and day.
 
 
 Calling every method consumes a concrete number of units depending on the information that you need to fetch. To see how many units consume these 5 methods, visit [this page](methods).
@@ -46,7 +46,7 @@ The list below describes returned values as result parameter:
 * song (array) => [ song_name (string), ...]
 
 ### Example:
-https://popnable.com/api/v2/getSongs?key=YOUR-KEY-ID&trend=233&day=2019-10-10
+https://popnable.com/api/v2/getDailyChart?key=YOUR-KEY-ID&trend=233&day=2019-10-10
 
 	{ 
 	   "error":"",
@@ -3364,4 +3364,57 @@ https://popnable.com/api/v2/getSongs?key=YOUR-KEY-ID&trend=233&day=2019-10-10
 
 ## getWeeklyChart()
 Accepts 2 required parameters. Up to 40 chart entries at once request.
+
+Similar to `getDailyChart()` method. The only difference is the way how we grep data. The specified `day` parameter is a breakpoint where we know which week you have in your mind. 
+ 
+### Example: 
+https://popnable.com/api/v2/getWeeklyChart?key=YOUR-API-KEY&trend=233&day=2019-10-10
+
+## getMonthlyChart()
+Accepts 2 required parameters. Up to 40 chart entries at once request.
+
+Similar to `getDailyChart()` method. The only difference is the way how we grep data. The specified `day` parameter is a breakpoint where we know which month you have in your mind.
+ 
+### Example: 
+https://popnable.com/api/v2/getMonthlyChart?key=YOUR-API-KEY&trend=233&day=2019-10-10
+
+## getYearEndChart()
+Accepts 2 required parameters. Up to 40 chart entries at once request.
+
+Similar to `getDailyChart()` method. The only difference is the way how we grep data. The specified `day` parameter is a breakpoint where we know which year you have in your mind.
+ 
+### Example: 
+https://popnable.com/api/v2/getYearEndChart?key=YOUR-API-KEY&trend=233&day=2019-10-10
+
+## getArtistChart()
+Accepts 2 required parameters. Up to 40 chart entries at once request.
+
+**Required parameters**
+
+* trend (integer)
+* day (date)
+
+
+ Response
+
+As expected, the response is JSON-formatted.
+
+The list below describes returned values as result parameter:
+
+**Required values:**
+
+* number_position (integer)
+* days_on (integer)
+* last_day_position (integer)
+* peak_position (integer)
+* count_of_views (integer)
+* day (date)
+* trend_id (integer)
+* trend_name (string)
+* trend_flag (string)
+* song_id (integer)
+* singers (array) => [ singer_id (int), artist_name (string), ...]
+
+### Example:
+https://popnable.com/api/v2/getDailyChart?key=YOUR-KEY-ID&trend=233&day=2019-10-10
 
