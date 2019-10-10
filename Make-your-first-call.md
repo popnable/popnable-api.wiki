@@ -5,6 +5,7 @@ In the following call, we show you an example of how to use Popnable API Library
 3. Invoke Popnable API Client Wrapper to initialize your key `new \Popnable\Client($api_key)`
 4. Create an instance to the command that you would like to fetch data. In this example, we request Songs API. As a parameter put the initialization variable `new \Popnable\Commands\Songs($client);`.
 5. As the final step, call the method of the API that you would like. Here we call `getSongs()` with required parameters described in [Songs API](songs-api).
+6. Handle the received json [response](response) as you need.
 
  > <?php
     require_once __DIR__ . '/vendor/autoload.php'; // Autoload files using Composer autoload
