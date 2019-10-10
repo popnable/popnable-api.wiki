@@ -6,6 +6,7 @@ Our Popnable PHP Library Page includes all the documentation related to Popnable
 ## Get Started
 * [Get API KEY ](get-api-key)
 * [Consumption of units](consumption-of-units)
+* [Response](response)
 
 ## Library
 * [Installation of Popnable API Library](installation)
