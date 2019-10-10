@@ -3395,7 +3395,7 @@ Accepts 2 required parameters. Up to 40 chart entries at once request.
 * day (date)
 
 
- Response
+**Response**
 
 As expected, the response is JSON-formatted.
 
@@ -3404,17 +3404,830 @@ The list below describes returned values as result parameter:
 **Required values:**
 
 * number_position (integer)
-* days_on (integer)
+* months_on (integer)
 * last_day_position (integer)
 * peak_position (integer)
-* count_of_views (integer)
-* day (date)
+* count_of_views (integer) 
 * trend_id (integer)
 * trend_name (string)
 * trend_flag (string)
 * song_id (integer)
 * singers (array) => [ singer_id (int), artist_name (string), ...]
+...
 
 ### Example:
-https://popnable.com/api/v2/getDailyChart?key=YOUR-KEY-ID&trend=233&day=2019-10-10
+https://popnable.com/api/v2/getArtistChart?key=YOUR-KEY-ID&trend=233&day=2019-09-10
 
+	{ 
+	   "error":"",
+	   "error_number":"",
+	   "response_code":200,
+	   "result":[ 
+		  { 
+			 "number_position":"1",
+			 "months_on":"50",
+			 "last_month_position":"3",
+			 "peak_position":"1",
+			 "count_of_views":"11113181",
+			 "trend_name":"Bulgaria",
+			 "trend_id":"22",
+			 "trend_flag":"https:\/\/popnable.com\/images\/flags\/circle\/Bulgaria.png",
+			 "singer_id":"48",
+			 "month_name":"September 2019",
+			 "month_id":"2019-09",
+			 "singer":{ 
+				"id":48,
+				"artist_name":"Preslava",
+				"day_added":"2015-03-05 04:00:38",
+				"artist_thumbnail_large":"https:\/\/popnable.com\/images\/singers\/large\/preslava_1569489074_bulgaria_top_100_22.jpg",
+				"artist_thumbnail_small":"https:\/\/popnable.com\/images\/singers\/small\/preslava_1569489074_bulgaria_top_100_22.jpg"
+			 }
+		  },
+		  { 
+			 "number_position":"2",
+			 "months_on":"51",
+			 "last_month_position":"1",
+			 "peak_position":"1",
+			 "count_of_views":"10805137",
+			 "trend_name":"Bulgaria",
+			 "trend_id":"22",
+			 "trend_flag":"https:\/\/popnable.com\/images\/flags\/circle\/Bulgaria.png",
+			 "singer_id":"23",
+			 "month_name":"September 2019",
+			 "month_id":"2019-09",
+			 "singer":{ 
+				"id":23,
+				"artist_name":"Azis",
+				"day_added":"2015-03-05 03:17:17",
+				"artist_thumbnail_large":"https:\/\/popnable.com\/images\/singers\/large\/azis_1569489086_bulgaria_top_100_22.jpg",
+				"artist_thumbnail_small":"https:\/\/popnable.com\/images\/singers\/small\/azis_1569489086_bulgaria_top_100_22.jpg"
+			 }
+		  },
+		  { 
+			 "number_position":"3",
+			 "months_on":"51",
+			 "last_month_position":"2",
+			 "peak_position":"1",
+			 "count_of_views":"7397993",
+			 "trend_name":"Bulgaria",
+			 "trend_id":"22",
+			 "trend_flag":"https:\/\/popnable.com\/images\/flags\/circle\/Bulgaria.png",
+			 "singer_id":"35",
+			 "month_name":"September 2019",
+			 "month_id":"2019-09",
+			 "singer":{ 
+				"id":35,
+				"artist_name":"Galena",
+				"day_added":"2015-03-05 03:38:23",
+				"artist_thumbnail_large":"https:\/\/popnable.com\/images\/singers\/large\/Galena_22.jpeg",
+				"artist_thumbnail_small":"https:\/\/popnable.com\/images\/singers\/small\/Galena_22.jpeg"
+			 }
+		  },
+		  { 
+			 "number_position":"4",
+			 "months_on":"51",
+			 "last_month_position":"4",
+			 "peak_position":"1",
+			 "count_of_views":"6007268",
+			 "trend_name":"Bulgaria",
+			 "trend_id":"22",
+			 "trend_flag":"https:\/\/popnable.com\/images\/flags\/circle\/Bulgaria.png",
+			 "singer_id":"1",
+			 "month_name":"September 2019",
+			 "month_id":"2019-09",
+			 "singer":{ 
+				"id":1,
+				"artist_name":"Krisko",
+				"day_added":"2015-03-05 02:21:37",
+				"artist_thumbnail_large":"https:\/\/popnable.com\/images\/singers\/large\/krisko_1569489082_bulgaria_top_100_22.jpg",
+				"artist_thumbnail_small":"https:\/\/popnable.com\/images\/singers\/small\/krisko_1569489082_bulgaria_top_100_22.jpg"
+			 }
+		  },
+		  { 
+			 "number_position":"5",
+			 "months_on":"51",
+			 "last_month_position":"8",
+			 "peak_position":"3",
+			 "count_of_views":"5026158",
+			 "trend_name":"Bulgaria",
+			 "trend_id":"22",
+			 "trend_flag":"https:\/\/popnable.com\/images\/flags\/circle\/Bulgaria.png",
+			 "singer_id":"28",
+			 "month_name":"September 2019",
+			 "month_id":"2019-09",
+			 "singer":{ 
+				"id":28,
+				"artist_name":"Toni Storaro",
+				"day_added":"2015-03-05 03:26:54",
+				"artist_thumbnail_large":"https:\/\/popnable.com\/images\/singers\/large\/toni_storaro_1569489078_bulgaria_top_100_22.jpg",
+				"artist_thumbnail_small":"https:\/\/popnable.com\/images\/singers\/small\/toni_storaro_1569489078_bulgaria_top_100_22.jpg"
+			 }
+		  },
+		  { 
+			 "number_position":"6",
+			 "months_on":"39",
+			 "last_month_position":"6",
+			 "peak_position":"2",
+			 "count_of_views":"4123022",
+			 "trend_name":"Bulgaria",
+			 "trend_id":"22",
+			 "trend_flag":"https:\/\/popnable.com\/images\/flags\/circle\/Bulgaria.png",
+			 "singer_id":"21",
+			 "month_name":"September 2019",
+			 "month_id":"2019-09",
+			 "singer":{ 
+				"id":21,
+				"artist_name":"Slavi Trifonov & Ku-Ku Band",
+				"day_added":"2015-03-05 03:13:21",
+				"artist_thumbnail_large":"https:\/\/popnable.com\/images\/singers\/large\/slavi_trifonov_ku_ku_band_1569489047_bulgaria_top_100_22.jpg",
+				"artist_thumbnail_small":"https:\/\/popnable.com\/images\/singers\/small\/slavi_trifonov_ku_ku_band_1569489047_bulgaria_top_100_22.jpg"
+			 }
+		  },
+		  { 
+			 "number_position":"7",
+			 "months_on":"51",
+			 "last_month_position":"15",
+			 "peak_position":"7",
+			 "count_of_views":"4043049",
+			 "trend_name":"Bulgaria",
+			 "trend_id":"22",
+			 "trend_flag":"https:\/\/popnable.com\/images\/flags\/circle\/Bulgaria.png",
+			 "singer_id":"26",
+			 "month_name":"September 2019",
+			 "month_id":"2019-09",
+			 "singer":{ 
+				"id":26,
+				"artist_name":"Sofi Marinova",
+				"day_added":"2015-03-05 03:23:36",
+				"artist_thumbnail_large":"https:\/\/popnable.com\/images\/singers\/large\/sofi_marinova_1569489095_bulgaria_top_100_22.jpg",
+				"artist_thumbnail_small":"https:\/\/popnable.com\/images\/singers\/small\/sofi_marinova_1569489095_bulgaria_top_100_22.jpg"
+			 }
+		  },
+		  { 
+			 "number_position":"8",
+			 "months_on":"51",
+			 "last_month_position":"14",
+			 "peak_position":"3",
+			 "count_of_views":"3994786",
+			 "trend_name":"Bulgaria",
+			 "trend_id":"22",
+			 "trend_flag":"https:\/\/popnable.com\/images\/flags\/circle\/Bulgaria.png",
+			 "singer_id":"29",
+			 "month_name":"September 2019",
+			 "month_id":"2019-09",
+			 "singer":{ 
+				"id":29,
+				"artist_name":"Emanuela",
+				"day_added":"2015-03-05 03:29:03",
+				"artist_thumbnail_large":"https:\/\/popnable.com\/images\/singers\/large\/emanuela_1569489043_bulgaria_top_100_22.jpg",
+				"artist_thumbnail_small":"https:\/\/popnable.com\/images\/singers\/small\/emanuela_1569489043_bulgaria_top_100_22.jpg"
+			 }
+		  },
+		  { 
+			 "number_position":"9",
+			 "months_on":"51",
+			 "last_month_position":"5",
+			 "peak_position":"1",
+			 "count_of_views":"3888131",
+			 "trend_name":"Bulgaria",
+			 "trend_id":"22",
+			 "trend_flag":"https:\/\/popnable.com\/images\/flags\/circle\/Bulgaria.png",
+			 "singer_id":"51",
+			 "month_name":"September 2019",
+			 "month_id":"2019-09",
+			 "singer":{ 
+				"id":51,
+				"artist_name":"Fiki",
+				"day_added":"2015-03-05 04:04:07",
+				"artist_thumbnail_large":"https:\/\/popnable.com\/images\/singers\/large\/fiki_1569489068_bulgaria_top_100_22.jpg",
+				"artist_thumbnail_small":"https:\/\/popnable.com\/images\/singers\/small\/fiki_1569489068_bulgaria_top_100_22.jpg"
+			 }
+		  },
+		  { 
+			 "number_position":"10",
+			 "months_on":"51",
+			 "last_month_position":"7",
+			 "peak_position":"4",
+			 "count_of_views":"3688723",
+			 "trend_name":"Bulgaria",
+			 "trend_id":"22",
+			 "trend_flag":"https:\/\/popnable.com\/images\/flags\/circle\/Bulgaria.png",
+			 "singer_id":"73",
+			 "month_name":"September 2019",
+			 "month_id":"2019-09",
+			 "singer":{ 
+				"id":73,
+				"artist_name":"Tsvetelina Yaneva",
+				"day_added":"2015-03-07 20:03:19",
+				"artist_thumbnail_large":"https:\/\/popnable.com\/images\/singers\/large\/tsvetelina_yaneva_1569488924_bulgaria_top_100_22.jpg",
+				"artist_thumbnail_small":"https:\/\/popnable.com\/images\/singers\/small\/tsvetelina_yaneva_1569488924_bulgaria_top_100_22.jpg"
+			 }
+		  },
+		  { 
+			 "number_position":"11",
+			 "months_on":"51",
+			 "last_month_position":"13",
+			 "peak_position":"2",
+			 "count_of_views":"3660004",
+			 "trend_name":"Bulgaria",
+			 "trend_id":"22",
+			 "trend_flag":"https:\/\/popnable.com\/images\/flags\/circle\/Bulgaria.png",
+			 "singer_id":"38",
+			 "month_name":"September 2019",
+			 "month_id":"2019-09",
+			 "singer":{ 
+				"id":38,
+				"artist_name":"Desi Slava",
+				"day_added":"2015-03-05 03:44:40",
+				"artist_thumbnail_large":"https:\/\/popnable.com\/images\/singers\/large\/desi_slava_1569489052_bulgaria_top_100_22.jpg",
+				"artist_thumbnail_small":"https:\/\/popnable.com\/images\/singers\/small\/desi_slava_1569489052_bulgaria_top_100_22.jpg"
+			 }
+		  },
+		  { 
+			 "number_position":"12",
+			 "months_on":"51",
+			 "last_month_position":"10",
+			 "peak_position":"6",
+			 "count_of_views":"3580619",
+			 "trend_name":"Bulgaria",
+			 "trend_id":"22",
+			 "trend_flag":"https:\/\/popnable.com\/images\/flags\/circle\/Bulgaria.png",
+			 "singer_id":"30",
+			 "month_name":"September 2019",
+			 "month_id":"2019-09",
+			 "singer":{ 
+				"id":30,
+				"artist_name":"Alisia",
+				"day_added":"2015-03-05 03:30:09",
+				"artist_thumbnail_large":"https:\/\/popnable.com\/images\/singers\/large\/alisia_1569489034_bulgaria_top_100_22.jpg",
+				"artist_thumbnail_small":"https:\/\/popnable.com\/images\/singers\/small\/alisia_1569489034_bulgaria_top_100_22.jpg"
+			 }
+		  },
+		  { 
+			 "number_position":"13",
+			 "months_on":"51",
+			 "last_month_position":"19",
+			 "peak_position":"2",
+			 "count_of_views":"3480952",
+			 "trend_name":"Bulgaria",
+			 "trend_id":"22",
+			 "trend_flag":"https:\/\/popnable.com\/images\/flags\/circle\/Bulgaria.png",
+			 "singer_id":"40",
+			 "month_name":"September 2019",
+			 "month_id":"2019-09",
+			 "singer":{ 
+				"id":40,
+				"artist_name":"Emilia",
+				"day_added":"2015-03-05 03:48:28",
+				"artist_thumbnail_large":"https:\/\/popnable.com\/images\/singers\/large\/emilia_1569488931_bulgaria_top_100_22.jpg",
+				"artist_thumbnail_small":"https:\/\/popnable.com\/images\/singers\/small\/emilia_1569488931_bulgaria_top_100_22.jpg"
+			 }
+		  },
+		  { 
+			 "number_position":"14",
+			 "months_on":"51",
+			 "last_month_position":"11",
+			 "peak_position":"1",
+			 "count_of_views":"3354509",
+			 "trend_name":"Bulgaria",
+			 "trend_id":"22",
+			 "trend_flag":"https:\/\/popnable.com\/images\/flags\/circle\/Bulgaria.png",
+			 "singer_id":"50",
+			 "month_name":"September 2019",
+			 "month_id":"2019-09",
+			 "singer":{ 
+				"id":50,
+				"artist_name":"Galin",
+				"day_added":"2015-03-05 04:03:10",
+				"artist_thumbnail_large":"https:\/\/popnable.com\/images\/singers\/large\/galin_1569489059_bulgaria_top_100_22.jpg",
+				"artist_thumbnail_small":"https:\/\/popnable.com\/images\/singers\/small\/galin_1569489059_bulgaria_top_100_22.jpg"
+			 }
+		  },
+		  { 
+			 "number_position":"15",
+			 "months_on":"51",
+			 "last_month_position":"18",
+			 "peak_position":"2",
+			 "count_of_views":"3277482",
+			 "trend_name":"Bulgaria",
+			 "trend_id":"22",
+			 "trend_flag":"https:\/\/popnable.com\/images\/flags\/circle\/Bulgaria.png",
+			 "singer_id":"44",
+			 "month_name":"September 2019",
+			 "month_id":"2019-09",
+			 "singer":{ 
+				"id":44,
+				"artist_name":"Konstantin",
+				"day_added":"2015-03-05 03:53:07",
+				"artist_thumbnail_large":"https:\/\/popnable.com\/images\/singers\/large\/Konstantin_22.jpeg",
+				"artist_thumbnail_small":"https:\/\/popnable.com\/images\/singers\/small\/Konstantin_22.jpeg"
+			 }
+		  },
+		  { 
+			 "number_position":"16",
+			 "months_on":"12",
+			 "last_month_position":"152",
+			 "peak_position":"16",
+			 "count_of_views":"3269960",
+			 "trend_name":"Bulgaria",
+			 "trend_id":"22",
+			 "trend_flag":"https:\/\/popnable.com\/images\/flags\/circle\/Bulgaria.png",
+			 "singer_id":"35340",
+			 "month_name":"September 2019",
+			 "month_id":"2019-09",
+			 "singer":{ 
+				"id":35340,
+				"artist_name":"Desi Dobreva",
+				"day_added":"2018-10-23 08:55:08",
+				"artist_thumbnail_large":"https:\/\/popnable.com\/images\/singers\/large\/desi_dobreva_bulgaria_top_40_22.jpg",
+				"artist_thumbnail_small":"https:\/\/popnable.com\/images\/singers\/small\/desi_dobreva_bulgaria_top_40_22.jpg"
+			 }
+		  },
+		  { 
+			 "number_position":"17",
+			 "months_on":"51",
+			 "last_month_position":"24",
+			 "peak_position":"1",
+			 "count_of_views":"3194206",
+			 "trend_name":"Bulgaria",
+			 "trend_id":"22",
+			 "trend_flag":"https:\/\/popnable.com\/images\/flags\/circle\/Bulgaria.png",
+			 "singer_id":"2",
+			 "month_name":"September 2019",
+			 "month_id":"2019-09",
+			 "singer":{ 
+				"id":2,
+				"artist_name":"Dim4Ou",
+				"day_added":"2015-03-05 02:25:55",
+				"artist_thumbnail_large":"https:\/\/popnable.com\/images\/singers\/large\/dim4ou_1569488939_bulgaria_top_100_22.jpg",
+				"artist_thumbnail_small":"https:\/\/popnable.com\/images\/singers\/small\/dim4ou_1569488939_bulgaria_top_100_22.jpg"
+			 }
+		  },
+		  { 
+			 "number_position":"18",
+			 "months_on":"33",
+			 "last_month_position":"25",
+			 "peak_position":"1",
+			 "count_of_views":"3164741",
+			 "trend_name":"Bulgaria",
+			 "trend_id":"22",
+			 "trend_flag":"https:\/\/popnable.com\/images\/flags\/circle\/Bulgaria.png",
+			 "singer_id":"13387",
+			 "month_name":"September 2019",
+			 "month_id":"2019-09",
+			 "singer":{ 
+				"id":13387,
+				"artist_name":"Adnan Beats",
+				"day_added":"2017-01-07 10:40:16",
+				"artist_thumbnail_large":"https:\/\/popnable.com\/images\/singers\/large\/adnan_beats_1569473474_bulgaria_top_100_22.jpg",
+				"artist_thumbnail_small":"https:\/\/popnable.com\/images\/singers\/small\/adnan_beats_1569473474_bulgaria_top_100_22.jpg"
+			 }
+		  },
+		  { 
+			 "number_position":"19",
+			 "months_on":"34",
+			 "last_month_position":"12",
+			 "peak_position":"6",
+			 "count_of_views":"3016821",
+			 "trend_name":"Bulgaria",
+			 "trend_id":"22",
+			 "trend_flag":"https:\/\/popnable.com\/images\/flags\/circle\/Bulgaria.png",
+			 "singer_id":"12720",
+			 "month_name":"September 2019",
+			 "month_id":"2019-09",
+			 "singer":{ 
+				"id":12720,
+				"artist_name":"Ork Nazmiler",
+				"day_added":"2016-12-15 16:02:49",
+				"artist_thumbnail_large":"https:\/\/popnable.com\/images\/singers\/large\/ork_nazmiler_bulgaria_top_50_22.jpeg",
+				"artist_thumbnail_small":"https:\/\/popnable.com\/images\/singers\/small\/ork_nazmiler_bulgaria_top_50_22.jpeg"
+			 }
+		  },
+		  { 
+			 "number_position":"20",
+			 "months_on":"9",
+			 "last_month_position":"30",
+			 "peak_position":"20",
+			 "count_of_views":"2953090",
+			 "trend_name":"Bulgaria",
+			 "trend_id":"22",
+			 "trend_flag":"https:\/\/popnable.com\/images\/flags\/circle\/Bulgaria.png",
+			 "singer_id":"38806",
+			 "month_name":"September 2019",
+			 "month_id":"2019-09",
+			 "singer":{ 
+				"id":38806,
+				"artist_name":"Dessita",
+				"day_added":"2019-01-17 16:39:10",
+				"artist_thumbnail_large":"https:\/\/popnable.com\/images\/singers\/large\/dessita_bulgaria_top_40_22.jpg",
+				"artist_thumbnail_small":"https:\/\/popnable.com\/images\/singers\/small\/dessita_bulgaria_top_40_22.jpg"
+			 }
+		  },
+		  { 
+			 "number_position":"21",
+			 "months_on":"27",
+			 "last_month_position":"16",
+			 "peak_position":"10",
+			 "count_of_views":"2895640",
+			 "trend_name":"Bulgaria",
+			 "trend_id":"22",
+			 "trend_flag":"https:\/\/popnable.com\/images\/flags\/circle\/Bulgaria.png",
+			 "singer_id":"19562",
+			 "month_name":"September 2019",
+			 "month_id":"2019-09",
+			 "singer":{ 
+				"id":19562,
+				"artist_name":"Sasho Roman",
+				"day_added":"2017-07-10 14:00:41",
+				"artist_thumbnail_large":"https:\/\/popnable.com\/images\/singers\/large\/sasho_roman_bulgaria_top_50_22.jpg",
+				"artist_thumbnail_small":"https:\/\/popnable.com\/images\/singers\/small\/sasho_roman_bulgaria_top_50_22.jpg"
+			 }
+		  },
+		  { 
+			 "number_position":"22",
+			 "months_on":"51",
+			 "last_month_position":"42",
+			 "peak_position":"15",
+			 "count_of_views":"2850179",
+			 "trend_name":"Bulgaria",
+			 "trend_id":"22",
+			 "trend_flag":"https:\/\/popnable.com\/images\/flags\/circle\/Bulgaria.png",
+			 "singer_id":"34",
+			 "month_name":"September 2019",
+			 "month_id":"2019-09",
+			 "singer":{ 
+				"id":34,
+				"artist_name":"Boris Dali",
+				"day_added":"2015-03-05 03:36:08",
+				"artist_thumbnail_large":"https:\/\/popnable.com\/images\/singers\/large\/boris_dali_1569489114_bulgaria_top_100_22.jpg",
+				"artist_thumbnail_small":"https:\/\/popnable.com\/images\/singers\/small\/boris_dali_1569489114_bulgaria_top_100_22.jpg"
+			 }
+		  },
+		  { 
+			 "number_position":"23",
+			 "months_on":"51",
+			 "last_month_position":"22",
+			 "peak_position":"2",
+			 "count_of_views":"2772559",
+			 "trend_name":"Bulgaria",
+			 "trend_id":"22",
+			 "trend_flag":"https:\/\/popnable.com\/images\/flags\/circle\/Bulgaria.png",
+			 "singer_id":"20",
+			 "month_name":"September 2019",
+			 "month_id":"2019-09",
+			 "singer":{ 
+				"id":20,
+				"artist_name":"100 Kila",
+				"day_added":"2015-03-05 03:08:34",
+				"artist_thumbnail_large":"https:\/\/popnable.com\/images\/singers\/large\/100_kila_1569489038_bulgaria_top_100_22.jpg",
+				"artist_thumbnail_small":"https:\/\/popnable.com\/images\/singers\/small\/100_kila_1569489038_bulgaria_top_100_22.jpg"
+			 }
+		  },
+		  { 
+			 "number_position":"24",
+			 "months_on":"51",
+			 "last_month_position":"23",
+			 "peak_position":"2",
+			 "count_of_views":"2758730",
+			 "trend_name":"Bulgaria",
+			 "trend_id":"22",
+			 "trend_flag":"https:\/\/popnable.com\/images\/flags\/circle\/Bulgaria.png",
+			 "singer_id":"32",
+			 "month_name":"September 2019",
+			 "month_id":"2019-09",
+			 "singer":{ 
+				"id":32,
+				"artist_name":"Anelia",
+				"day_added":"2015-03-05 03:33:23",
+				"artist_thumbnail_large":"https:\/\/popnable.com\/images\/singers\/large\/anelia_1569489056_bulgaria_top_100_22.jpg",
+				"artist_thumbnail_small":"https:\/\/popnable.com\/images\/singers\/small\/anelia_1569489056_bulgaria_top_100_22.jpg"
+			 }
+		  },
+		  { 
+			 "number_position":"25",
+			 "months_on":"51",
+			 "last_month_position":"17",
+			 "peak_position":"5",
+			 "count_of_views":"2673308",
+			 "trend_name":"Bulgaria",
+			 "trend_id":"22",
+			 "trend_flag":"https:\/\/popnable.com\/images\/flags\/circle\/Bulgaria.png",
+			 "singer_id":"52",
+			 "month_name":"September 2019",
+			 "month_id":"2019-09",
+			 "singer":{ 
+				"id":52,
+				"artist_name":"Tedi Alexandrova",
+				"day_added":"2015-03-05 04:05:39",
+				"artist_thumbnail_large":"https:\/\/popnable.com\/images\/singers\/large\/tedi_alexandrova_1569488928_bulgaria_top_100_22.jpg",
+				"artist_thumbnail_small":"https:\/\/popnable.com\/images\/singers\/small\/tedi_alexandrova_1569488928_bulgaria_top_100_22.jpg"
+			 }
+		  },
+		  { 
+			 "number_position":"26",
+			 "months_on":"50",
+			 "last_month_position":"28",
+			 "peak_position":"13",
+			 "count_of_views":"2569947",
+			 "trend_name":"Bulgaria",
+			 "trend_id":"22",
+			 "trend_flag":"https:\/\/popnable.com\/images\/flags\/circle\/Bulgaria.png",
+			 "singer_id":"31",
+			 "month_name":"September 2019",
+			 "month_id":"2019-09",
+			 "singer":{ 
+				"id":31,
+				"artist_name":"Andrea",
+				"day_added":"2015-03-05 03:31:53",
+				"artist_thumbnail_large":"https:\/\/popnable.com\/images\/singers\/large\/andrea_1569489005_bulgaria_top_100_22.jpg",
+				"artist_thumbnail_small":"https:\/\/popnable.com\/images\/singers\/small\/andrea_1569489005_bulgaria_top_100_22.jpg"
+			 }
+		  },
+		  { 
+			 "number_position":"27",
+			 "months_on":"25",
+			 "last_month_position":"27",
+			 "peak_position":"3",
+			 "count_of_views":"2497928",
+			 "trend_name":"Bulgaria",
+			 "trend_id":"22",
+			 "trend_flag":"https:\/\/popnable.com\/images\/flags\/circle\/Bulgaria.png",
+			 "singer_id":"21195",
+			 "month_name":"September 2019",
+			 "month_id":"2019-09",
+			 "singer":{ 
+				"id":21195,
+				"artist_name":"V:rgo",
+				"day_added":"2017-09-09 09:08:05",
+				"artist_thumbnail_large":"https:\/\/popnable.com\/images\/singers\/large\/vrgo_bulgaria_top_50_22.jpg",
+				"artist_thumbnail_small":"https:\/\/popnable.com\/images\/singers\/small\/vrgo_bulgaria_top_50_22.jpg"
+			 }
+		  },
+		  { 
+			 "number_position":"28",
+			 "months_on":"39",
+			 "last_month_position":"20",
+			 "peak_position":"11",
+			 "count_of_views":"2486493",
+			 "trend_name":"Bulgaria",
+			 "trend_id":"22",
+			 "trend_flag":"https:\/\/popnable.com\/images\/flags\/circle\/Bulgaria.png",
+			 "singer_id":"8447",
+			 "month_name":"September 2019",
+			 "month_id":"2019-09",
+			 "singer":{ 
+				"id":8447,
+				"artist_name":"Dara",
+				"day_added":"2016-07-16 06:40:43",
+				"artist_thumbnail_large":"https:\/\/popnable.com\/images\/singers\/large\/dara_bulgaria_top_50_22.jpeg",
+				"artist_thumbnail_small":"https:\/\/popnable.com\/images\/singers\/small\/dara_bulgaria_top_50_22.jpeg"
+			 }
+		  },
+		  { 
+			 "number_position":"29",
+			 "months_on":"19",
+			 "last_month_position":"80",
+			 "peak_position":"29",
+			 "count_of_views":"2454185",
+			 "trend_name":"Bulgaria",
+			 "trend_id":"22",
+			 "trend_flag":"https:\/\/popnable.com\/images\/flags\/circle\/Bulgaria.png",
+			 "singer_id":"27485",
+			 "month_name":"September 2019",
+			 "month_id":"2019-09",
+			 "singer":{ 
+				"id":27485,
+				"artist_name":"Medi",
+				"day_added":"2018-03-20 12:48:34",
+				"artist_thumbnail_large":"https:\/\/popnable.com\/images\/singers\/large\/medi_bulgaria_top_40_22.jpg",
+				"artist_thumbnail_small":"https:\/\/popnable.com\/images\/singers\/small\/medi_bulgaria_top_40_22.jpg"
+			 }
+		  },
+		  { 
+			 "number_position":"30",
+			 "months_on":"12",
+			 "last_month_position":"31",
+			 "peak_position":"3",
+			 "count_of_views":"2386018",
+			 "trend_name":"Bulgaria",
+			 "trend_id":"22",
+			 "trend_flag":"https:\/\/popnable.com\/images\/flags\/circle\/Bulgaria.png",
+			 "singer_id":"34728",
+			 "month_name":"September 2019",
+			 "month_id":"2019-09",
+			 "singer":{ 
+				"id":34728,
+				"artist_name":"Denis Teofikov",
+				"day_added":"2018-10-09 07:37:27",
+				"artist_thumbnail_large":"https:\/\/popnable.com\/images\/singers\/large\/denis_teofikov_1569473459_bulgaria_top_100_22.jpg",
+				"artist_thumbnail_small":"https:\/\/popnable.com\/images\/singers\/small\/denis_teofikov_1569473459_bulgaria_top_100_22.jpg"
+			 }
+		  },
+		  { 
+			 "number_position":"31",
+			 "months_on":"51",
+			 "last_month_position":"41",
+			 "peak_position":"6",
+			 "count_of_views":"2308884",
+			 "trend_name":"Bulgaria",
+			 "trend_id":"22",
+			 "trend_flag":"https:\/\/popnable.com\/images\/flags\/circle\/Bulgaria.png",
+			 "singer_id":"49",
+			 "month_name":"September 2019",
+			 "month_id":"2019-09",
+			 "singer":{ 
+				"id":49,
+				"artist_name":"Yanitsa",
+				"day_added":"2015-03-05 04:02:00",
+				"artist_thumbnail_large":"https:\/\/popnable.com\/images\/singers\/large\/yanitsa_1569489102_bulgaria_top_100_22.jpg",
+				"artist_thumbnail_small":"https:\/\/popnable.com\/images\/singers\/small\/yanitsa_1569489102_bulgaria_top_100_22.jpg"
+			 }
+		  },
+		  { 
+			 "number_position":"32",
+			 "months_on":"51",
+			 "last_month_position":"48",
+			 "peak_position":"8",
+			 "count_of_views":"2307854",
+			 "trend_name":"Bulgaria",
+			 "trend_id":"22",
+			 "trend_flag":"https:\/\/popnable.com\/images\/flags\/circle\/Bulgaria.png",
+			 "singer_id":"1099",
+			 "month_name":"September 2019",
+			 "month_id":"2019-09",
+			 "singer":{ 
+				"id":1099,
+				"artist_name":"Djordan",
+				"day_added":"2015-07-26 10:57:33",
+				"artist_thumbnail_large":"https:\/\/popnable.com\/images\/singers\/large\/djordan_1569473468_bulgaria_top_100_22.jpg",
+				"artist_thumbnail_small":"https:\/\/popnable.com\/images\/singers\/small\/djordan_1569473468_bulgaria_top_100_22.jpg"
+			 }
+		  },
+		  { 
+			 "number_position":"33",
+			 "months_on":"51",
+			 "last_month_position":"35",
+			 "peak_position":"1",
+			 "count_of_views":"2231563",
+			 "trend_name":"Bulgaria",
+			 "trend_id":"22",
+			 "trend_flag":"https:\/\/popnable.com\/images\/flags\/circle\/Bulgaria.png",
+			 "singer_id":"19",
+			 "month_name":"September 2019",
+			 "month_id":"2019-09",
+			 "singer":{ 
+				"id":19,
+				"artist_name":"Pavell & Venci Venc",
+				"day_added":"2015-03-05 03:06:21",
+				"artist_thumbnail_large":"https:\/\/popnable.com\/images\/singers\/large\/pavell_venci_venc_1569488920_bulgaria_top_100_22.jpg",
+				"artist_thumbnail_small":"https:\/\/popnable.com\/images\/singers\/small\/pavell_venci_venc_1569488920_bulgaria_top_100_22.jpg"
+			 }
+		  },
+		  { 
+			 "number_position":"34",
+			 "months_on":"51",
+			 "last_month_position":"39",
+			 "peak_position":"6",
+			 "count_of_views":"2180129",
+			 "trend_name":"Bulgaria",
+			 "trend_id":"22",
+			 "trend_flag":"https:\/\/popnable.com\/images\/flags\/circle\/Bulgaria.png",
+			 "singer_id":"909",
+			 "month_name":"September 2019",
+			 "month_id":"2019-09",
+			 "singer":{ 
+				"id":909,
+				"artist_name":"Skandau",
+				"day_added":"2015-07-14 16:05:47",
+				"artist_thumbnail_large":"https:\/\/popnable.com\/images\/singers\/large\/SKANDAU_22.jpeg",
+				"artist_thumbnail_small":"https:\/\/popnable.com\/images\/singers\/small\/SKANDAU_22.jpeg"
+			 }
+		  },
+		  { 
+			 "number_position":"35",
+			 "months_on":"13",
+			 "last_month_position":"50",
+			 "peak_position":"22",
+			 "count_of_views":"2102844",
+			 "trend_name":"Bulgaria",
+			 "trend_id":"22",
+			 "trend_flag":"https:\/\/popnable.com\/images\/flags\/circle\/Bulgaria.png",
+			 "singer_id":"33570",
+			 "month_name":"September 2019",
+			 "month_id":"2019-09",
+			 "singer":{ 
+				"id":33570,
+				"artist_name":"Bandata Na Ruba",
+				"day_added":"2018-09-12 06:58:33",
+				"artist_thumbnail_large":"https:\/\/popnable.com\/images\/singers\/large\/bandata_na_ruba_bulgaria_top_40_22.jpg",
+				"artist_thumbnail_small":"https:\/\/popnable.com\/images\/singers\/small\/bandata_na_ruba_bulgaria_top_40_22.jpg"
+			 }
+		  },
+		  { 
+			 "number_position":"36",
+			 "months_on":"36",
+			 "last_month_position":"9",
+			 "peak_position":"2",
+			 "count_of_views":"2001955",
+			 "trend_name":"Bulgaria",
+			 "trend_id":"22",
+			 "trend_flag":"https:\/\/popnable.com\/images\/flags\/circle\/Bulgaria.png",
+			 "singer_id":"10941",
+			 "month_name":"September 2019",
+			 "month_id":"2019-09",
+			 "singer":{ 
+				"id":10941,
+				"artist_name":"Tita",
+				"day_added":"2016-10-07 10:31:11",
+				"artist_thumbnail_large":"https:\/\/popnable.com\/images\/singers\/large\/tita_1569473464_bulgaria_top_100_22.jpg",
+				"artist_thumbnail_small":"https:\/\/popnable.com\/images\/singers\/small\/tita_1569473464_bulgaria_top_100_22.jpg"
+			 }
+		  },
+		  { 
+			 "number_position":"37",
+			 "months_on":"23",
+			 "last_month_position":"21",
+			 "peak_position":"9",
+			 "count_of_views":"1985618",
+			 "trend_name":"Bulgaria",
+			 "trend_id":"22",
+			 "trend_flag":"https:\/\/popnable.com\/images\/flags\/circle\/Bulgaria.png",
+			 "singer_id":"23308",
+			 "month_name":"September 2019",
+			 "month_id":"2019-09",
+			 "singer":{ 
+				"id":23308,
+				"artist_name":"Papi Hans",
+				"day_added":"2017-11-10 09:58:45",
+				"artist_thumbnail_large":"https:\/\/popnable.com\/images\/singers\/large\/papi_hans_bulgaria_top_50_22.jpg",
+				"artist_thumbnail_small":"https:\/\/popnable.com\/images\/singers\/small\/papi_hans_bulgaria_top_50_22.jpg"
+			 }
+		  },
+		  { 
+			 "number_position":"38",
+			 "months_on":"51",
+			 "last_month_position":"33",
+			 "peak_position":"6",
+			 "count_of_views":"1961974",
+			 "trend_name":"Bulgaria",
+			 "trend_id":"22",
+			 "trend_flag":"https:\/\/popnable.com\/images\/flags\/circle\/Bulgaria.png",
+			 "singer_id":"42",
+			 "month_name":"September 2019",
+			 "month_id":"2019-09",
+			 "singer":{ 
+				"id":42,
+				"artist_name":"Iliyan",
+				"day_added":"2015-03-05 03:50:40",
+				"artist_thumbnail_large":"https:\/\/popnable.com\/images\/singers\/large\/iliyan_1569488845_bulgaria_top_100_22.jpg",
+				"artist_thumbnail_small":"https:\/\/popnable.com\/images\/singers\/small\/iliyan_1569488845_bulgaria_top_100_22.jpg"
+			 }
+		  },
+		  { 
+			 "number_position":"39",
+			 "months_on":"49",
+			 "last_month_position":"76",
+			 "peak_position":"32",
+			 "count_of_views":"1910098",
+			 "trend_name":"Bulgaria",
+			 "trend_id":"22",
+			 "trend_flag":"https:\/\/popnable.com\/images\/flags\/circle\/Bulgaria.png",
+			 "singer_id":"72",
+			 "month_name":"September 2019",
+			 "month_id":"2019-09",
+			 "singer":{ 
+				"id":72,
+				"artist_name":"Rayna",
+				"day_added":"2015-03-07 20:01:40",
+				"artist_thumbnail_large":"https:\/\/popnable.com\/images\/singers\/large\/Rayna_22.jpeg",
+				"artist_thumbnail_small":"https:\/\/popnable.com\/images\/singers\/small\/Rayna_22.jpeg"
+			 }
+		  },
+		  { 
+			 "number_position":"40",
+			 "months_on":"31",
+			 "last_month_position":"43",
+			 "peak_position":"15",
+			 "count_of_views":"1881620",
+			 "trend_name":"Bulgaria",
+			 "trend_id":"22",
+			 "trend_flag":"https:\/\/popnable.com\/images\/flags\/circle\/Bulgaria.png",
+			 "singer_id":"15615",
+			 "month_name":"September 2019",
+			 "month_id":"2019-09",
+			 "singer":{ 
+				"id":15615,
+				"artist_name":"Ax Dain",
+				"day_added":"2017-03-16 14:58:21",
+				"artist_thumbnail_large":"https:\/\/popnable.com\/images\/singers\/large\/ax_dain_bulgaria_top_50_22.jpeg",
+				"artist_thumbnail_small":"https:\/\/popnable.com\/images\/singers\/small\/ax_dain_bulgaria_top_50_22.jpeg"
+			 }
+		  }
+	   ],
+	   "units":{ 
+		  "total":"2000000",
+		  "used":"191",
+		  "left":1999809,
+		  "current_request_consume":10
+	   }
+	}
