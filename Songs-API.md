@@ -5,7 +5,7 @@ This page describes methods concerning Songs API. Songs API gives you an opportu
 * getSongsByTrend() - fetching songs by particular trend and a day.
 * getVideos() - fetching songs existing in Popnable by their YouTube Video Code.
 
-Calling every method consumes a concrete number of units depending on the information that you need to fetch. To see how many units consume these 3 methods, visit [this page](methods-api).
+Calling every method consumes a concrete number of units depending on the information that you need to fetch. To see how many units consume these 3 methods, visit [this page](methods).
 
 ## Methods
 ### getSongs()
